@@ -17,4 +17,16 @@ select.addEventListener("change", function () {
         image.src = "images/arlene.jpg";
     }
 
+    else if(character === "scooby"){
+        image.src = "images/scooby.png";
+    }
+
+    else if(character === "shaggy"){
+        image.src = "images/shaggy.jpg";
+    }
+
+    else if(character === "fred"){
+        image.src = "images/fred.jpg";
+    }
+
 });
